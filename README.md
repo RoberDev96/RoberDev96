@@ -87,6 +87,33 @@ Soy **Desarrollador Frontend** con más de 2 años de experiencia creando aplica
 
 ---
 
+### 🎬 AnimePahe Stream - React
+
+<a href="https://animepahe-frontend.vercel.app/">
+  <img width="45%" alt="AnimePahe Stream" src="https://raw.githubusercontent.com/RoberDev96/Animepahe-frontend/refs/heads/main/public/animeAphi.png" />
+</a>
+
+**Plataforma de búsqueda y descarga de anime** - Construida con React, Vite y TanStack Query para máxima velocidad y experiencia de usuario.
+
+**✨ Características:**
+- ⚡ Búsqueda instantánea con URL como fuente de verdad
+- 📺 Catálogo completo con información detallada de cada anime
+- 📥 Enlaces de descarga directa por episodio (vía pahe.win)
+- 🧩 Paginación inteligente de episodios (30 por página)
+- 🎨 Diseño responsivo y moderno con TailwindCSS
+- 🔄 Caché eficiente con TanStack Query
+- 💎 Interfaz limpia y enfocada en la experiencia de usuario
+
+**🛠️ Tecnologías:**
+- React 18 | Vite | TypeScript | TanStack Query | React Router | TailwindCSS
+
+**🔗 Enlaces:**
+- [Demo en vivo](https://animepahe-frontend.vercel.app/)
+- [Repositorio](https://github.com/RoberDev96/Animepahe-frontend)
+- [API Backend](https://animepahe-api-indol.vercel.app/api/search?q=naruto)
+
+---
+
 ### ⚡ PokeApi - Versión Astro
 
 <a href="https://poke-api-astro-beta.vercel.app/pokemons/1">
