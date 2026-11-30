@@ -2,7 +2,7 @@
 
 ## 🚀 Sobre mí
 
-Soy **Desarrollador Frontend** con más de 2 años de experiencia creando aplicaciones web escalables. Me apasiona escribir código limpio, resolver problemas complejos y compartir conocimiento con la comunidad.
+Soy **Desarrollador Frontend** con más de 5 años de experiencia creando aplicaciones web escalables. Me apasiona escribir código limpio, resolver problemas complejos y compartir conocimiento con la comunidad.
 
 ## 🛠 Tecnologías y Herramientas
 
